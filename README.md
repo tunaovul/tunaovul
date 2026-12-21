@@ -1,6 +1,6 @@
 # Hi, I'm Tuna
 
-I'm a Cognitive Systems student. Most of the repos here come from a system I set up to work on open maths problems. One AI model looks for a proof and a different one tries to find holes in it. If the proof holds up, the last step is getting it checked in Lean.
+I'm a Cognitive Systems student. Most of the repos here come from a system I set up to work on open maths problems. One AI model looks for a proof and a different one tries to find holes in it. Lean is my verifier.
 
 I'm not a mathematician. My part is the system and picking the problems.
 
